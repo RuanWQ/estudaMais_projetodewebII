@@ -1,4 +1,4 @@
-# Estuda Mais
+# Studyflow
 
 Aplicativo web para organizar tarefas de estudo. Cada tarefa tem título, tempo estimado, prioridade e estado de conclusão. É possível listar, cadastrar, marcar como concluída, reabrir e excluir tarefas.
 
@@ -39,4 +39,4 @@ npm run build
 npm run preview
 ```
 
-O build cria `dist/manifest.webmanifest`, `dist/icone.svg` e `dist/sw.js`. Abra a versão de produção em um navegador compatível usando localhost ou HTTPS para instalar o Estuda Mais como aplicativo.
+O build cria `dist/manifest.webmanifest`, `dist/icone.svg` e `dist/sw.js`. Abra a versão de produção em um navegador compatível usando localhost ou HTTPS para instalar o Studyflow como aplicativo.

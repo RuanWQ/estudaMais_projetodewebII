@@ -10,7 +10,7 @@ export default function App() {
   return (
     <BrowserRouter>
       <header className="navbar">
-        <NavLink to="/" className="logo">Estuda Mais</NavLink>
+        <NavLink to="/" className="logo">Studyflow</NavLink>
         <nav className="nav-links" aria-label="Navegação principal">
           <NavLink to="/" end>Início</NavLink>
           <NavLink to="/cadastro">Cadastro</NavLink>
