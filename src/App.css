@@ -21,6 +21,7 @@ body {
 }
 
 .logo {
+  text-decoration: none;
   font-weight: 700;
   font-size: 1.1rem;
   color: #60a5fa;
@@ -52,6 +53,15 @@ body {
 .page h1 {
   margin-bottom: 16px;
   font-size: 1.6rem;
+}
+
+.eyebrow {
+  margin-bottom: 8px;
+  color: #60a5fa;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
 }
 
 .page h2 {

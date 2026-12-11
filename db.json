@@ -1,74 +1,14 @@
 {
   "tarefas": [
-    {
-      "id": 1,
-      "titulo": "Revisar fundamentos de HTML",
-      "tempo": 40,
-      "prioridade": "Alta",
-      "finalizada": false
-    },
-    {
-      "id": 2,
-      "titulo": "Praticar seletores CSS",
-      "tempo": 35,
-      "prioridade": "Média",
-      "finalizada": false
-    },
-    {
-      "id": 3,
-      "titulo": "Estudar componentes React",
-      "tempo": 60,
-      "prioridade": "Alta",
-      "finalizada": false
-    },
-    {
-      "id": 4,
-      "titulo": "Revisar JavaScript moderno",
-      "tempo": 45,
-      "prioridade": "Média",
-      "finalizada": true
-    },
-    {
-      "id": 5,
-      "titulo": "Fazer exercícios de arrays",
-      "tempo": 30,
-      "prioridade": "Baixa",
-      "finalizada": false
-    },
-    {
-      "id": 6,
-      "titulo": "Estudar useState e useEffect",
-      "tempo": 50,
-      "prioridade": "Alta",
-      "finalizada": false
-    },
-    {
-      "id": 7,
-      "titulo": "Praticar React Router",
-      "tempo": 40,
-      "prioridade": "Média",
-      "finalizada": false
-    },
-    {
-      "id": 10,
-      "titulo": "Revisar validação de formulários",
-      "tempo": 25,
-      "prioridade": "Média",
-      "finalizada": false
-    },
-    {
-      "titulo": "Fazer um Projeto em React",
-      "tempo": 80,
-      "prioridade": "Média",
-      "finalizada": true,
-      "id": 11
-    },
-    {
-      "titulo": "Fazer um Projeto em React",
-      "tempo": 85,
-      "prioridade": "Baixa",
-      "finalizada": false,
-      "id": 12
-    }
+    { "id": 1, "titulo": "Revisar componentes React", "tempo": 45, "prioridade": "Alta", "finalizada": false },
+    { "id": 2, "titulo": "Estudar useState e eventos", "tempo": 35, "prioridade": "Alta", "finalizada": true },
+    { "id": 3, "titulo": "Praticar useEffect", "tempo": 50, "prioridade": "Média", "finalizada": false },
+    { "id": 4, "titulo": "Ler sobre React Router", "tempo": 30, "prioridade": "Média", "finalizada": false },
+    { "id": 5, "titulo": "Fazer exercícios de JavaScript", "tempo": 60, "prioridade": "Alta", "finalizada": true },
+    { "id": 6, "titulo": "Revisar requisições com fetch", "tempo": 40, "prioridade": "Baixa", "finalizada": false },
+    { "id": 7, "titulo": "Estudar JSON Server", "tempo": 25, "prioridade": "Média", "finalizada": false },
+    { "id": 8, "titulo": "Organizar anotações da disciplina", "tempo": 20, "prioridade": "Baixa", "finalizada": true },
+    { "id": 9, "titulo": "Implementar operações CRUD", "tempo": 75, "prioridade": "Alta", "finalizada": false },
+    { "id": 10, "titulo": "Preparar apresentação do projeto", "tempo": 55, "prioridade": "Média", "finalizada": false }
   ]
 }
