@@ -4,9 +4,9 @@ Aplicativo web para cadastrar e organizar tarefas de estudo. Cada tarefa tem tí
 
 ## Integrantes
 
-- [Preencher com o nome completo do integrante 1]
-- [Preencher com o nome completo do integrante 2]
-- [Preencher com o nome completo do integrante 3]
+- [Ruan da Silva Almeida]
+- [Pedro Henrique Cruz]
+- [João Paulo Carvalho]
 
 ## Como executar
 
