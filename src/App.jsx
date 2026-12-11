@@ -1,6 +1,7 @@
 import { BrowserRouter, Routes, Route, NavLink } from 'react-router-dom';
 import Cadastro from './pages/Cadastro';
 import NaoEncontrado from './pages/NaoEncontrado';
+import tarefasService from './services/tarefasService';
 import './App.css';
 
 export default function App() {
@@ -15,8 +16,8 @@ export default function App() {
 
       <main className="container">
         <Routes>
-          <Route path="/" element={<Cadastro />} />
-          <Route path="/cadastro" element={<Cadastro />} />
+          <Route path="/" element={<Cadastro servico={tarefasService} />} />
+          <Route path="/cadastro" element={<Cadastro servico={tarefasService} />} />
           <Route path="*" element={<NaoEncontrado />} />
         </Routes>
       </main>

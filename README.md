@@ -1,39 +1,40 @@
-# Estuda Mais — Etapa 3
+# Estuda Mais
 
-Aplicação de tarefas de estudo em React, com API local simulada pelo json-server.
+Aplicativo web para cadastrar e organizar tarefas de estudo. Cada tarefa tem título, tempo estimado, prioridade e estado de conclusão. É possível listar, criar, marcar ou reabrir e excluir tarefas.
 
-## Funcionalidades
-- Página de cadastro de tarefas de estudo.
-- Formulário controlado por estado (`useState`) com 4 campos: texto (nome da tarefa), número (tempo estimado em minutos), lista de opções (prioridade) e caixa de marcar (finalizada).
-- Validação com mensagem de erro quando falta campo obrigatório ou quando o número é zero ou negativo.
-- Listagem carregada da API com `GET` e salvamento persistente com `POST`.
-- Exclusão de tarefas com `DELETE` e alteração de conclusão com `PUT`.
-- Mensagem de erro quando a API não está disponível para carregar, salvar, alterar ou excluir tarefas.
+## Integrantes
 
-## Como rodar localmente
+- [Preencher com o nome completo do integrante 1]
+- [Preencher com o nome completo do integrante 2]
+- [Preencher com o nome completo do integrante 3]
 
-Instale as dependências:
+## Como executar
+
+Requer Node.js e npm.
 
 ```bash
 npm install
 ```
 
-Inicie a API em um terminal:
+Em um terminal, inicie a API local:
 
 ```bash
 npm run api
 ```
 
-Em outro terminal, inicie o site:
+Em outro terminal, inicie a aplicação:
 
 ```bash
 npm run dev
 ```
 
-O json-server disponibiliza as tarefas em `http://localhost:3001/tarefas`. Os cadastros, alterações e exclusões ficam salvos em `db.json`.
+Acesse o endereço local informado pelo Vite. A API usa `http://localhost:3001/tarefas`, com dados persistidos em `db.json`.
 
-Se a API estiver desligada, a página Cadastro mostra uma mensagem de erro. Para testar, pare o terminal da API e recarregue a página.
+## Build e instalação
 
-## Antes de entregar
-1. Tire os três prints solicitados (lista antes e depois de excluir, tarefa marcada após recarregar e mensagem de erro com a API desligada) ou grave um vídeo de até 2 minutos.
-2. Escreva o nome completo de todos os integrantes no comentário da entrega.
+```bash
+npm run build
+npm run preview
+```
+
+O build gera o manifest, o ícone e `dist/sw.js`. Para instalar como aplicativo, abra a versão de produção em um navegador compatível usando HTTPS ou localhost e escolha a opção de instalar.
